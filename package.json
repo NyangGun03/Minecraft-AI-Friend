@@ -1,0 +1,17 @@
+{
+  "name": "minecraft-ai-friend-adapter",
+  "version": "1.0.0",
+  "description": "JavaScript Minecraft adapter for the Python AI Friend core.",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "check": "node --check bot.js && node --check actions.js && node --check actionRunner.js && node --check chatCommands.js && node --check apiClient.js"
+  },
+  "dependencies": {
+    "axios": "^1.17.0",
+    "mineflayer": "^4.37.1",
+    "mineflayer-collectblock": "^1.6.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "mineflayer-pvp": "^1.3.2"
+  }
+}

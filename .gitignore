@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+*.tmp
+.env
+
+*.log
+memory.json
+memo.txt
+_old_files/
+PROJECT_REPORT_draft.md
